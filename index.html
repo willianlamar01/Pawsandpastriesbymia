@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F4A7B9" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Paws and Pastries by Mia</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER / HERO ========== -->
+  <header id="home">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="nav-logo">
+        <span class="nav-brand">Paws &amp; Pastries</span>
+      </div>
+
+      <!-- Hamburger Button (mobile only) -->
+      <button
+        class="hamburger"
+        id="hamburgerBtn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        type="button"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="navMenu" role="list">
+        <li><a href="#home"    class="nav-link" onclick="closeMenu()">Home</a></li>
+        <li><a href="#about"   class="nav-link" onclick="closeMenu()">About</a></li>
+        <li><a href="#menu"    class="nav-link" onclick="closeMenu()">Menu</a></li>
+        <li><a href="#orders"  class="nav-link" onclick="closeMenu()">Order</a></li>
+        <li><a href="#contact" class="nav-link" onclick="closeMenu()">Contact</a></li>
+      </ul>
+
+      <!-- Overlay for mobile menu -->
+      <div class="nav-overlay" id="navOverlay" onclick="closeMenu()"></div>
+    </nav>
+
+    <div class="hero">
+      <img src="mialogo.png" alt="Paws and Pastries by Mia logo" class="hero-logo" width="240" height="240">
+      <h1 class="hero-title">Paws and Pastries by Mia</h1>
+      <p class="hero-slogan">Baked Fresh, Made with Love</p>
+      <a href="#menu" class="btn-primary">See Our Menu</a>
+    </div>
+  </header>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Us</h2>
+      <div class="about-content">
+        <p>Welcome to Paws and Pastries by Mia where every treat is made with love, care, and a little bit of magic. What started as a passion for baking at home turned into a dream of sharing sweets that bring people comfort, joy, and connection.</p>
+        <p>We believe desserts should feel personal—like a warm memory in every bite. That's why everything is made fresh, in small batches, and always with quality ingredients. Whether it's a birthday cake, a late-night cookie craving, or a custom order for a special moment, we're here to make it sweet and unforgettable.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENU ========== -->
+  <section id="menu">
+    <div class="container">
+      <h2 class="section-title">Our Menu</h2>
+
+      <!-- Category 1: Tres Leches Mini Cakes -->
+      <div class="menu-category">
+        <h3 class="category-title">Tres Leches Mini Cakes</h3>
+        <div class="menu-grid">
+          <div class="menu-card"><h4 class="item-name">Ferrero Rocher</h4><p class="item-price">$9</p></div>
+          <div class="menu-card"><h4 class="item-name">Biscoff Cookie Butter</h4><p class="item-price">$8</p></div>
+          <div class="menu-card"><h4 class="item-name">Oreo</h4><p class="item-price">$8</p></div>
+          <div class="menu-card"><h4 class="item-name">Banana Pudding</h4><p class="item-price">$8</p></div>
+          <div class="menu-card"><h4 class="item-name">Vanilla</h4><p class="item-price">$8</p></div>
+          <div class="menu-card"><h4 class="item-name">Strawberry</h4><p class="item-price">$8</p></div>
+        </div>
+        <div class="pricing-note">
+          <p><span class="label">Single:</span> $9 / $8</p>
+          <p><span class="label">Full Pan:</span> $55</p>
+          <p><span class="label">Custom / Add-ons</span> (strawberries, coconut flakes, extra toppings): <span>+$5–$15</span></p>
+        </div>
+      </div>
+
+      <!-- Category 2: Dipped Sweets -->
+      <div class="menu-category">
+        <h3 class="category-title">Dipped Sweets</h3>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <h4 class="item-name">Rice Krispie Treats</h4>
+            <p class="item-desc">Dipped or drizzled</p>
+            <p class="item-price">4 ct — $12</p>
+          </div>
+          <div class="menu-card">
+            <h4 class="item-name">Chocolate Dipped Strawberries</h4>
+            <p class="item-price">4 ct — $8</p>
+            <p class="item-price">Half dozen — $12</p>
+            <p class="item-price">Dozen — $20</p>
+          </div>
+          <div class="menu-card">
+            <h4 class="item-name">Chocolate Dipped Pretzels</h4>
+            <p class="item-price">4 ct — $10</p>
+          </div>
+          <div class="menu-card">
+            <h4 class="item-name">Chocolate Dipped Oreos</h4>
+            <p class="item-price">4 ct — $8</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 3: Cookies -->
+      <div class="menu-category">
+        <h3 class="category-title">Cookies</h3>
+        <p class="category-subtitle">Hershey's Cookies &amp; Cream · Cookie Monster · Cinnamon Crunch · S'mores · Fruity Pebbles · Strawberry Stuffed Marshmallow</p>
+        <div class="menu-grid">
+          <div class="menu-card"><h4 class="item-name">Single</h4><p class="item-price">$4</p></div>
+          <div class="menu-card"><h4 class="item-name">Half Dozen</h4><p class="item-price">$22</p></div>
+          <div class="menu-card"><h4 class="item-name">Dozen</h4><p class="item-price">$35</p></div>
+        </div>
+      </div>
+
+      <!-- Category 4: Cheesecake Cups -->
+      <div class="menu-category">
+        <h3 class="category-title">Cheesecake Cups</h3>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <h4 class="item-name">Strawberry Cheesecake</h4>
+            <p class="item-price">$5</p>
+          </div>
+          <div class="menu-card">
+            <h4 class="item-name">Oreo Cheesecake</h4>
+            <p class="item-price">$5</p>
+          </div>
+          <div class="menu-card">
+            <h4 class="item-name">Strawberry Crunch</h4>
+            <p class="item-price">$5</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== HOW TO ORDER ========== -->
+  <section id="orders">
+    <div class="container">
+      <h2 class="section-title">How to Order</h2>
+      <div class="orders-content">
+        <div class="order-card">
+          <h3>Place Your Order</h3>
+          <ul>
+            <li>Instagram DM: <a href="https://instagram.com/pawsandpastriesbymia" target="_blank" rel="noopener noreferrer">@pawsandpastriesbymia</a></li>
+            <li>Text / Call: <a href="tel:9802862799">(980) 286-2799</a></li>
+            <li>Email: <a href="mailto:miabarber342@gmail.com">miabarber342@gmail.com</a></li>
+          </ul>
+        </div>
+        <div class="order-card">
+          <h3>Custom Orders</h3>
+          <p>Custom orders are available! Please order at least <strong>3–5 days in advance</strong> to guarantee your request.</p>
+        </div>
+        <div class="order-card">
+          <h3>Pickup &amp; Delivery</h3>
+          <ul>
+            <li>Pickup available — Charlotte NC, University Area</li>
+            <li>Delivery available within the University area / max 15 miles away</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOURS ========== -->
+  <section id="hours">
+    <div class="container">
+      <h2 class="section-title">Hours</h2>
+      <div class="hours-table">
+        <div class="hours-row">
+          <span class="day">Monday – Thursday</span>
+          <span class="time">9:00 AM – 8:00 PM</span>
+        </div>
+        <div class="hours-row">
+          <span class="day">Friday – Saturday</span>
+          <span class="time">Hours vary (pop-up schedule)</span>
+        </div>
+        <div class="hours-row">
+          <span class="day">Sunday</span>
+          <span class="time">Closed</span>
+        </div>
+      </div>
+      <p class="hours-note">Follow us on Instagram and TikTok for pop-up announcements and schedule updates!</p>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="contact-label">Phone</span>
+          <a href="tel:9802862799" class="contact-value">(980) 286-2799</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <a href="mailto:miabarber342@gmail.com" class="contact-value">miabarber342@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Instagram</span>
+          <a href="https://instagram.com/pawsandpastriesbymia" target="_blank" rel="noopener noreferrer" class="contact-value">@pawsandpastriesbymia</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">TikTok</span>
+          <a href="https://tiktok.com/@pawsandpastriesbymia" target="_blank" rel="noopener noreferrer" class="contact-value">@pawsandpastriesbymia</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Location</span>
+          <a href="https://www.google.com/maps/search/University+Area+Charlotte+NC" target="_blank" rel="noopener noreferrer" class="contact-value map-link">Charlotte, NC — University Area</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="container">
+      <p class="footer-brand">Paws and Pastries by Mia</p>
+      <p class="footer-sub">Baked Fresh, Made with Love &mdash; Charlotte, NC</p>
+      <p class="footer-copy">&copy; 2025 Paws and Pastries by Mia. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ========== CANVAS: CHISPITAS ========== -->
+  <canvas id="sprinklesCanvas"></canvas>
+
+  <!-- ========== JAVASCRIPT ========== -->
+  <script src="main.js" defer></script>
+
+</body>
+</html>
